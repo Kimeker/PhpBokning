@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)https://webbkurs.ei.hv.se/~kiek0003/PHP%20TEST/skrivut.php -->
+<html lang="sv"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bokningssystem för redovisningar</title>
+    <link href="./index_files/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="text-center mb-4">Bokningssystem för redovisningar</h1>
+
+        <table class="table table-striped">
+            <thead class="table-dark">
+                <tr>
+                    <th>Tid</th>
+                    <th>Status</th>
+                    <th>Åtgärd</th>
+                </tr>
+            </thead>
+            <tbody>
+                            <tr>
+                    <td>09:00:00</td>
+                    <td>
+                                                    Bokad av: kim                                            </td>
+                    <td>
+                                                    <form method="POST">
+                                <input type="hidden" name="slot_tid" value="09:00:00">
+                                <button class="btn btn-danger" type="submit" name="avboka">Avboka</button>
+                            </form>
+                                            </td>
+                </tr>
+                            <tr>
+                    <td>10:00:00</td>
+                    <td>
+                                                    <span class="text-success">Ledig</span>
+                                            </td>
+                    <td>
+                                                    <form method="POST">
+                                <input class="form-control mb-2" type="text" name="namn" placeholder="Ditt namn" required="">
+                                <input type="hidden" name="slot_tid" value="10:00:00">
+                                <button class="btn btn-primary" type="submit" name="boka">Boka</button>
+                            </form>
+                                            </td>
+                </tr>
+                            <tr>
+                    <td>11:00:00</td>
+                    <td>
+                                                    <span class="text-success">Ledig</span>
+                                            </td>
+                    <td>
+                                                    <form method="POST">
+                                <input class="form-control mb-2" type="text" name="namn" placeholder="Ditt namn" required="">
+                                <input type="hidden" name="slot_tid" value="11:00:00">
+                                <button class="btn btn-primary" type="submit" name="boka">Boka</button>
+                            </form>
+                                            </td>
+                </tr>
+                            <tr>
+                    <td>14:00:00</td>
+                    <td>
+                                                    <span class="text-success">Ledig</span>
+                                            </td>
+                    <td>
+                                                    <form method="POST">
+                                <input class="form-control mb-2" type="text" name="namn" placeholder="Ditt namn" required="">
+                                <input type="hidden" name="slot_tid" value="14:00:00">
+                                <button class="btn btn-primary" type="submit" name="boka">Boka</button>
+                            </form>
+                                            </td>
+                </tr>
+                            <tr>
+                    <td>15:00:00</td>
+                    <td>
+                                                    <span class="text-success">Ledig</span>
+                                            </td>
+                    <td>
+                                                    <form method="POST">
+                                <input class="form-control mb-2" type="text" name="namn" placeholder="Ditt namn" required="">
+                                <input type="hidden" name="slot_tid" value="15:00:00">
+                                <button class="btn btn-primary" type="submit" name="boka">Boka</button>
+                            </form>
+                                            </td>
+                </tr>
+                            <tr>
+                    <td>16:00:00</td>
+                    <td>
+                                                    <span class="text-success">Ledig</span>
+                                            </td>
+                    <td>
+                                                    <form method="POST">
+                                <input class="form-control mb-2" type="text" name="namn" placeholder="Ditt namn" required="">
+                                <input type="hidden" name="slot_tid" value="16:00:00">
+                                <button class="btn btn-primary" type="submit" name="boka">Boka</button>
+                            </form>
+                                            </td>
+                </tr>
+                        </tbody>
+        </table>
+    </div>
+
+    <script src="./index_files/bootstrap.bundle.min.js.download" integrity="sha384-Y9DPSUq5upCh14nV8Ty0m2OdF5hWgHh1PMy2TRoaB30zWAnIkbCkC1X8R12Km+L7" crossorigin="anonymous"></script>
+
+
+</body></html>
